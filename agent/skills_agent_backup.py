@@ -9,8 +9,6 @@ from langchain.agents.middleware import AgentMiddleware, ModelRequest, ModelResp
 from langchain_core.messages import SystemMessage, ToolMessage
 from langchain_core.tools import BaseTool, tool, InjectedToolCallId
 from typing import Callable, List, Dict
-# OPENAI_BASE_URL="https://dashscope.aliyuncs.com/compatible-mode/v1"
-# OPENAI_API_KEY="sk-0c13acfa4a454c73a23a213ffd4d08e2"
 from env_utils import OPENAI_BASE_URL,OPENAI_API_KEY,OPENAI_MODEL_NAME
 from typing_extensions import Annotated
 from langgraph.types import Command
